@@ -16,10 +16,26 @@
     "q2",
     "q3",
     "q4",
+    "abilita_a",
+    "abilita_b",
+    "spam",
+    "mana",
     "q5",
     "q6",
     "q7",
+    "morti",
     "filo",
+    "pagella",
+    "m_double_blade",
+    "m_runeblade",
+    "m_war_hammer",
+    "m_druid_staff",
+    "m_war_drums",
+    "m_claws",
+    "m_bow",
+    "m_naga_trident",
+    "m_pickaxe",
+    "m_wizard_staff",
     "prossimi"
   ],
   "sections": {
@@ -34,6 +50,10 @@
     "s3": {
       "description": "Cosa ne esce e cosa fare la prossima volta",
       "start": "filo"
+    },
+    "s4": {
+      "description": "Pagella e tre messaggi chiave per ogni classe",
+      "start": "pagella"
     }
   },
   "faces": {
